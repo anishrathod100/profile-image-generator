@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.toastify {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
